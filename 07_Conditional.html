@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="result"></h1>
+    <!-- Enter ur age : <input type="text" id="age" onkeyup="checkCond()"> -->
+    <!-- Enter ur Marks Percentage : <input type="text" id="marks" onkeyup="checkResult()"> -->
+    Enter Month No : <input type="text" id="monthNo" onkeyup="checkMonth()">
+
+    <script>
+        function checkCond() {
+            let h1Obj = document.getElementById("result");
+            let age = Number(document.getElementById("age").value); // 19
+
+            // if (age >= 18) {
+            //     h1Obj.innerHTML = "U r ready to vote!";
+            // }
+
+            // 12>=18 && 12<=120
+            // false && true
+            // false
+
+            // 150>=18 && 150<=120
+            // true && false
+            // false
+
+            // 20>=18 && 20<=120
+            // true && true
+            // true
+
+            // if (age >= 18 && age <= 120) {
+            //     h1Obj.innerHTML = "U r ready to vote!";
+            // }
+            // else {
+            //     h1Obj.innerHTML = "U r not ready to vote!";
+            // }
+        }
+        function checkResult() {
+            let h1Obj = document.getElementById("result");
+            let marks = Math.round(Number(document.getElementById("marks").value));
+
+            if (marks >= 80 && marks <= 100) // 80-100
+            {
+                h1Obj.innerHTML = "Got admission in DU";
+                if (marks == 100)
+                    h1Obj.innerHTML += "<br> No fee will be charged!";
+                else if (marks >= 95)
+                    h1Obj.innerHTML += "<br> 50% Scholarship!";
+                // if,if-else,else-if,nested if,switch
+
+            }
+            else if (marks >= 60 && marks < 80) // 60-80
+            {
+                h1Obj.innerHTML = "Got admission in IPU";
+            }
+            else if (marks >= 33 && marks < 60) // 33-60
+            {
+                h1Obj.innerHTML = "Got admission in Any Private College";
+            }
+            else if (marks >= 0 && marks < 33) // 0-33
+            {
+                h1Obj.innerHTML = "Sell Tea";
+            }
+            else {
+                h1Obj.innerHTML = "Invalid Marks!";
+            }
+        }
+        function checkMonth() {
+            // month no. -> Month Name
+            let h1Obj = document.getElementById("result");
+            let monthNo = Number(document.getElementById("monthNo").value);
+
+            switch (monthNo) {
+                case 1:
+                    h1Obj.innerHTML = "January";
+                    break;
+                case 2:
+                    h1Obj.innerHTML = "February";
+                    break;
+                case 3:
+                    h1Obj.innerHTML = "March";
+                    break;
+                // ...
+                case 12:
+                    h1Obj.innerHTML = "December";
+                    break;
+                default: h1Obj.innerHTML = "invalid month no.";
+                    break;
+            }
+
+        }
+
+    </script>
+</body>
+
+</html>
+<!-- 20832 -->

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .brdr{
+            border: 10px solid red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <h1>
+        DOM -> Document Object Model
+    </h1>
+    <ul>
+        <li id="xyz">List 1</li>
+        <li>List 2</li>
+    </ul> -->
+
+    <h1 class="head xyz" name="heading">Heading 1</h1>
+    <h1 class="head" name="heading" id="head2">Heading 2</h1>
+    <h1 class="head" name="heading">Heading 3</h1>
+    <h1 class="head" name="heading">Heading 4</h1>
+    <h1 class="head" name="heading">Heading 5</h1>
+
+    <!-- <button id="incr">+</button>
+    <button id="decr">-</button> -->
+
+
+
+    <script>
+        // console.log(window);
+        // window.alert("hiii");
+        // console.log(document);
+        // console.dir(document);
+
+        // get element By ID
+        // const xyz=document.getElementById("xyz");
+        // console.log(xyz);
+        // console.dir(xyz);
+        // console.dir(typeof xyz);
+
+        console.log("----------------------------");
+
+        // const headArr = document.getElementsByClassName("head");
+        // const headArr = document.getElementsByTagName("h1");
+        // const headArr = document.getElementsByName("heading");
+        // document.querySelector("#head2").style.color = "red";// for single value
+        // const headArr = document.querySelectorAll(".head");
+        // const headArr = document.querySelectorAll("h1");
+        // const headArr = document.querySelectorAll("h1[name='heading']");
+        // console.log(headArr);
+        // headArr[2].style.color = "red";
+        // headArr[2].style.backgroundColor = "greenyellow";
+
+        // const img = document.createElement("img");
+        // img.src = "https://tpucdn.com/gpu-specs/images-new/c/4220-front-large.jpg";
+        // img.height = 200;
+
+        // document.querySelector("#incr").addEventListener("click", () => {
+        //     img.height += 100;
+        //     console.log(getComputedStyle(img).height);
+        // })
+        // document.querySelector("#decr").addEventListener("click", () => {
+        //     img.height -= 100;
+        // })
+
+        // setTimeout(() => {
+        //     document.body.appendChild(img);
+        // }, 3000);
+        // setTimeout(() => {
+        //     document.body.removeChild(img);
+        // }, 6000);
+
+        const h1=document.querySelector(".head");
+        setTimeout(() => {
+            h1.classList.add("brdr");
+        }, 2000);
+        setTimeout(() => {
+            // h1.classList.remove("brdr");
+            h1.classList.toggle("brdr");
+        }, 5000);
+        // console.log(h1.classList);
+        
+
+    </script>
+
+</body>
+
+</html>

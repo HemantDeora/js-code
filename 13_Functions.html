@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        // function :
+        // Advantages : 
+        // 1. Reusability of code 
+        // 2. Modularity -> independent to each other 
+        // 3. increase readibility 
+        // 4. Decrease complexity
+
+        // there are two types of functions
+        // 1. Pre-defined (in-built)
+        // 2. User-Defined 
+
+        // functions can be categorized in 4 categories
+
+        // 1. no argument no return type
+        // 2. no argument with return type
+        // 3. with argument no return type
+        // 4. with argument and with return type
+
+        // 1. no argument no return type
+        function greet() {
+            console.log("Good Morning Sir!");
+            // for(let i=1;i<10e9;i++);// 10s
+        }
+
+        // 2. no argument with return type
+        function getValueOfPI() {
+            // start
+            // tsk perform
+            // end 
+            return 3.14;
+        }
+
+        // 3. with argument no return type
+        function printVolumeOfSphere(r) {
+            let volume = 4 / 3 * getValueOfPI() * getCube(r);
+            console.log("the volume of sphere is :", volume);
+        }
+
+        // 4. with argument and with return type
+        function getCube(r) {
+            return r * r * r;
+        }
+
+        console.log("Hii");
+        // let result=Math.pow(2,7); // calling of function
+        // let result=greet(); // calling of function
+        // let result = getValueOfPI(); // calling of function
+        // let result = getCube(2); // calling of function
+        let result = printVolumeOfSphere(2.5); // calling of function
+        console.log("returned value is ", result);
+        console.log("Byee");
+
+        // console.log(Math.pow(3,4));
+
+
+    </script>
+</body>
+
+</html>

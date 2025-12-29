@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+    Enter Number 1 : <input type="text" id="inp1" value="99"> <br>
+    Enter Number 2 : <input type="text" id="inp2"> <br>
+    <button onclick="add()">sum</button>
+
+    <script>
+        function add()
+        {
+            let num1=Number(document.getElementById("inp1").value);
+            let num2=Number(document.getElementById("inp2").value);
+            let result=num1+num2;
+            const h1Obj=document.getElementById("res");
+            // h1Obj.innerHTML="result = "+result;
+            h1Obj.innerHTML="the sum of "+num1+" and "+num2+" is "+result;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 8861,
+    "name": "Aman Tiwari",
+    "age": null,
+    "isMarried": false,
+    "salary": 9.5,
+    "skills": ["MEAN", "MERN", "java fsd", "etc"],
+    "address": {
+      "city": "Noida",
+      "state": "UP",
+      "pincode": 201301,
+      "country": "INDIA"
+    }
+  },
+  {
+    "id": 1234,
+    "name": "Yaman Tiwari",
+    "age": null,
+    "isMarried": false,
+    "salary": 9.5,
+    "skills": ["MEAN", "MERN", "java fsd", "etc"],
+    "address": {
+      "city": "Noida",
+      "state": "UP",
+      "pincode": 201301,
+      "country": "INDIA"
+    }
+  }
+]
